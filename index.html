@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soft Era waitlist</title>
+<meta name="description" content="Soft Era is an iPhone habit app for your glow-up, with Mochi, a cat who locks your scroll apps until your morning is done. Join the waitlist.">
+<meta property="og:title" content="Soft Era: your soft era, with a cat">
+<meta property="og:description" content="A habit app where Mochi the cat keeps you on your routine. Join the waitlist.">
+<meta name="theme-color" content="#F7F2EE">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F7F2EE;--surface:#fff;--soft:#EFE3DC;--line:#E6DAD2;--accent:#9C5F55;--ink:#2A211C;--muted:#6E625A;--petal:#D9A3A0}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2{font-family:'Instrument Serif',Georgia,serif;font-weight:400;line-height:1.05;margin:0}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+button,input{font:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+/*mochi*/
+.mochi .m-tail,.mochi .m-body,.mochi .m-rise,.mochi .m-head,.mochi .m-eyes,.mochi .m-ear,.mochi .m-z,.mochi .m-heart,.mochi .m-squish{transform-box:fill-box}
+.mochi .m-tail{transform-origin:0% 100%;animation:m-tail 2.6s ease-in-out infinite alternate}
+.mochi .m-body{transform-origin:50% 100%;animation:m-breathe 3s ease-in-out infinite}
+.mochi .m-rise{animation:m-rise 3s ease-in-out infinite}
+.mochi .m-head{transform-origin:50% 100%}
+.mochi .m-eyes{transform-origin:50% 50%;animation:m-blink 4.2s infinite}
+.mochi .m-ear{transform-origin:50% 100%;animation:m-twitch 5.5s infinite}
+.mochi .m-z{opacity:0;animation:m-z 2.6s ease-out infinite}
+.mochi .m-z2{animation-delay:1.3s}
+.mochi .m-heart{transform-origin:50% 100%;animation:m-heart 2.2s ease-out infinite}
+.mochi .m-squish{transform-origin:50% 100%}
+.mochi-sleep .m-tail{animation-duration:4.4s}
+.mochi-sleep .m-body,.mochi-sleep .m-rise{animation-duration:4.4s}
+.mochi-sleep .m-head{animation:m-nod 4.4s ease-in-out infinite}
+.mochi-awake .m-head{animation:m-look 6s ease-in-out infinite}
+.mochi-happy .m-head{animation:m-bob 1.4s ease-in-out infinite}
+.mochi-happy .m-tail{animation-duration:1.2s}
+.mochi-pet .m-squish{animation:m-squish .7s ease-out 1}
+@keyframes m-tail{from{transform:rotate(-12deg)}to{transform:rotate(14deg)}}
+@keyframes m-breathe{0%,100%{transform:scale(1,1)}50%{transform:scale(1.03,1.05)}}
+@keyframes m-rise{0%,100%{transform:translateY(0)}50%{transform:translateY(-1.2px)}}
+@keyframes m-nod{0%,100%{transform:rotate(0) translateY(0)}50%{transform:rotate(-5deg) translateY(1.5px)}}
+@keyframes m-look{0%,30%,100%{transform:rotate(0)}40%,55%{transform:rotate(8deg)}65%,85%{transform:rotate(-5deg)}}
+@keyframes m-bob{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+@keyframes m-blink{0%,90%,100%{transform:scaleY(1)}94%{transform:scaleY(.1)}}
+@keyframes m-twitch{0%,78%,100%{transform:rotate(0)}81%{transform:rotate(-14deg)}84%{transform:rotate(0)}87%{transform:rotate(-9deg)}90%{transform:rotate(0)}}
+@keyframes m-z{0%{opacity:0;transform:translate(0,4px)}30%{opacity:1}100%{opacity:0;transform:translate(5px,-8px)}}
+@keyframes m-heart{0%{opacity:0;transform:translateY(4px) scale(.5)}20%{opacity:1;transform:translateY(0) scale(1.15)}35%{transform:scale(1)}75%{opacity:1;transform:translateY(-5px)}100%{opacity:0;transform:translateY(-10px)}}
+@keyframes m-squish{0%{transform:scale(1,1)}25%{transform:scale(1.12,.86)}55%{transform:scale(.95,1.08)}80%{transform:scale(1.02,.98)}100%{transform:scale(1,1)}}
+@media (prefers-reduced-motion: reduce){.mochi *{animation:none!important}}
+/*endmochi*/
+</style>
+</head>
+<body>
+
+<style>
+header{padding:18px 0}
+header .wrap{display:flex;align-items:center;justify-content:space-between}
+.logo{font-family:'Instrument Serif',serif;font-size:26px}
+.pill{font-size:13px;color:var(--muted);background:var(--surface);border:1px solid var(--line);border-radius:99px;padding:5px 12px}
+.hero{padding:8px 0 48px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center}
+.cat{width:150px;cursor:pointer;margin:0 0 6px -8px;background:none;border:0;padding:0}
+h1{font-size:clamp(40px,7vw,64px)}
+h1 em{color:var(--accent)}
+.sub{font-size:17px;color:var(--muted);max-width:30em;margin:16px 0 24px}
+form{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:18px;max-width:460px;box-shadow:0 10px 30px -18px rgba(42,33,28,.35)}
+.row{display:flex;gap:8px}
+input[type=email]{flex:1;height:52px;border:1px solid var(--line);border-radius:14px;padding:0 14px;font-size:16px;background:var(--bg);color:var(--ink)}
+.go{height:52px;border:0;border-radius:14px;padding:0 20px;background:var(--ink);color:#fff;font-weight:600;cursor:pointer;white-space:nowrap}
+.go:disabled{opacity:.6}
+.q{font-size:14px;color:var(--muted);margin:14px 0 8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:40px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:99px;padding:0 14px;font-size:14px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--soft);border-color:var(--petal);color:var(--accent);font-weight:600}
+.msg{font-size:14px;margin:10px 2px 0;min-height:1.2em}
+.msg.err{color:#B3261E}
+.fine{font-size:13px;color:var(--muted);margin:10px 2px 0}
+.done{text-align:center;padding:12px 4px}
+.done h2{font-size:34px;margin:4px 0 8px}
+.done p{color:var(--muted);margin:0 0 16px}
+.share{height:48px;border:1px solid var(--line);background:var(--bg);border-radius:14px;padding:0 18px;font-weight:600;cursor:pointer;color:var(--ink)}
+.phones{display:flex;justify-content:center;gap:14px}
+.ph{width:47%;max-width:250px;aspect-ratio:9/19.5;border:7px solid #1b1715;border-radius:34px;padding:22px 12px 12px;box-shadow:0 30px 50px -28px rgba(42,33,28,.6);overflow:hidden;font-size:11px;line-height:1.35}
+.ph p{margin:0}
+.today{background:var(--bg)}
+.hi{color:var(--muted)}
+.day{font-family:'Instrument Serif',serif;font-size:24px;line-height:1.05;margin:4px 0 10px!important}
+.day i{color:var(--accent)}
+.mc{display:flex;gap:6px;align-items:center;background:#fff;border-radius:14px;padding:8px;margin-bottom:10px}
+.mc svg{width:40px;height:auto;flex:none}
+.mc div{flex:1}
+.mc b{font-size:11px}
+.bar{display:block;height:5px;border-radius:9px;background:var(--soft);margin:4px 0}
+.bar i{display:block;height:100%;border-radius:9px;background:var(--accent)}
+.mc small{font-size:9px;color:var(--muted)}
+.sec{font-size:9px;letter-spacing:.06em;color:var(--accent);margin:8px 0 2px!important;font-weight:600}
+.t{display:flex;align-items:center;gap:6px;padding:4px 0;border-bottom:1px solid var(--line)}
+.t::before{content:"";flex:none;width:12px;height:12px;border-radius:50%;border:1.5px solid var(--ring,#CDBFB6)}
+.t.ok{text-decoration:line-through;color:var(--muted)}
+.t.ok::before{background:var(--accent);border-color:var(--accent)}
+.lock{background:linear-gradient(180deg,#F3E6E0,#D9A3A0);margin-top:48px;text-align:center}
+.dt{font-size:11px;color:var(--ink)}
+.tm{font-family:'Instrument Serif',serif;font-size:64px;line-height:1;margin:0 0 16px!important}
+.nt{text-align:left;background:rgba(255,255,255,.72);border-radius:14px;padding:7px 9px;margin-bottom:6px}
+.nt b{display:flex;justify-content:space-between;font-size:10px}
+.nt span{font-weight:400;color:var(--muted)}
+@media(max-width:760px){.ph{font-size:8px;padding:16px 8px 8px;border-width:5px;border-radius:26px}.day{font-size:17px}.tm{font-size:42px;margin-bottom:10px!important}.mc{padding:6px;gap:4px}.mc svg{width:28px}.mc b{font-size:8.5px}.mc small,.sec,.dt{font-size:7.5px}.nt b{font-size:8px}.t{padding:3px 0}.t::before{width:9px;height:9px}.hero .wrap{grid-template-columns:minmax(0,1fr);gap:36px}.cat{width:120px}.row{flex-direction:column}.row input[type=email]{flex:none;width:100%}.go{width:100%}.lock{margin-top:32px}}
+</style>
+<header><div class="wrap"><span class="logo">Soft Era</span><span class="pill">iPhone app, coming soon</span></div></header>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <button class="cat" id="cat" type="button" aria-label="Pet Mochi"><svg class="mochi mochi-happy" role="img" aria-label="Mochi the cat, purring" width="150" height="166" viewBox="0 0 72 80" style="display: block; overflow: visible">
+      <ellipse cx="36" cy="72" rx="31" ry="7" fill="#EFE3DC"></ellipse>
+      <g class="m-squish">
+      <path class="m-tail" d="M50 69c11 1 15-7 11-15" fill="none" stroke="#2A211C" stroke-width="2.2" stroke-linecap="round"></path>
+      <path class="m-body" d="M20 70c0-14 6-26 16-26s16 12 16 26z" fill="#FFFAF4" stroke="#2A211C" stroke-width="2" stroke-linejoin="round"></path>
+      <ellipse cx="30.5" cy="70" rx="4.5" ry="2.6" fill="#FFFAF4" stroke="#2A211C" stroke-width="1.6"></ellipse>
+      <ellipse cx="41.5" cy="70" rx="4.5" ry="2.6" fill="#FFFAF4" stroke="#2A211C" stroke-width="1.6"></ellipse>
+      <g class="m-rise"><g class="m-head">
+      <path d="M22 29l1.5-15 11 8z" fill="#E8B58A" stroke="#2A211C" stroke-width="2" stroke-linejoin="round"></path>
+      <g class="m-ear"><path d="M50 29l-1.5-15-11 8z" fill="#FFFAF4" stroke="#2A211C" stroke-width="2" stroke-linejoin="round"></path><path d="M46.5 24l-.8-6-4.4 3.4z" fill="#F2B8B5"></path></g>
+      <ellipse cx="36" cy="34" rx="16" ry="13.5" fill="#FFFAF4" stroke="#2A211C" stroke-width="2"></ellipse>
+      <path d="M24 30c3-5 7-7 10-7-1 3-5 6-10 7z" fill="#E8B58A"></path>
+      <g style="display: none"><path d="M27.5 35q3 2.4 6 0M38.5 35q3 2.4 6 0" fill="none" stroke="#2A211C" stroke-width="1.8" stroke-linecap="round"></path></g>
+      <g style="display: none"><g class="m-eyes"><circle cx="30.5" cy="34" r="2.3" fill="#2A211C"></circle><circle cx="41.5" cy="34" r="2.3" fill="#2A211C"></circle><circle cx="31.3" cy="33.2" r="0.7" fill="#FFFFFF"></circle><circle cx="42.3" cy="33.2" r="0.7" fill="#FFFFFF"></circle></g></g>
+      <g style="display: inline"><path d="M27.5 36q3-4 6 0M38.5 36q3-4 6 0" fill="none" stroke="#2A211C" stroke-width="1.8" stroke-linecap="round"></path><ellipse cx="25.5" cy="39.5" rx="2.6" ry="1.5" fill="#F2A7A7" opacity="0.8"></ellipse><ellipse cx="46.5" cy="39.5" rx="2.6" ry="1.5" fill="#F2A7A7" opacity="0.8"></ellipse></g>
+      <path d="M34.6 38.4h2.8l-1.4 1.6z" fill="#E59A9A" stroke="#E59A9A" stroke-width="1" stroke-linejoin="round"></path>
+      <path d="M36 40.2q-1.6 1.8-3.4.8M36 40.2q1.6 1.8 3.4.8" fill="none" stroke="#2A211C" stroke-width="1.3" stroke-linecap="round"></path>
+      <path d="M26 45.5q10 5.5 20 0" fill="none" stroke="#9C5F55" stroke-width="3" stroke-linecap="round"></path>
+      <circle cx="36" cy="49" r="2.2" fill="#E9B949" stroke="#2A211C" stroke-width="1"></circle>
+      </g></g>
+      </g>
+      <g style="display: none"><text class="m-z" x="53" y="18" font-family="Inter, sans-serif" font-size="10" font-weight="600" fill="#2A211C">z</text><text class="m-z m-z2" x="58" y="12" font-family="Inter, sans-serif" font-size="8" font-weight="600" fill="#2A211C">z</text></g>
+      <g style="display: inline"><path class="m-heart" d="M58 22c-2.6-2-5-3.5-5-5.6a2.5 2.5 0 0 1 5-.9 2.5 2.5 0 0 1 5 .9c0 2.1-2.4 3.6-5 5.6z" fill="#9C5F55"></path></g>
+    </svg></button>
+    <h1>Your 30-day soft era, with <em>a cat</em> who keeps you on it.</h1>
+    <p class="sub">Mochi locks your scroll apps until your morning routine is done, texts you in her own little voice, and never makes you restart a streak.</p>
+    <form id="f" novalidate>
+      <div id="fields">
+        <div class="row">
+          <label for="email" style="position:absolute;left:-9999px">Email</label>
+          <input id="email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="your email" required>
+          <button class="go" id="go" type="submit">Join the waitlist</button>
+        </div>
+        <p class="q">What do you want Mochi to help with? <span style="opacity:.7">(optional)</span></p>
+        <div class="chips" id="chips"></div>
+        <p class="msg" id="msg" role="status"></p>
+        <p class="fine">One email when Soft Era launches. No spam, ever.</p>
+      </div>
+      <div class="done" id="done" hidden>
+        <h2>You're on the list 🐾</h2>
+        <p>Mochi will text you first when Soft Era is out.</p>
+        <button class="share" id="share" type="button">Send it to a friend</button>
+        <p class="msg" id="shareMsg" role="status"></p>
+      </div>
+    </form>
+  </div>
+  <div class="phones" aria-label="Soft Era app preview">
+    <div class="ph today">
+      <p class="hi">Good morning, Aisha</p>
+      <p class="day">Day 12 of your<br><i>soft era</i></p>
+      <div class="mc"><svg class="mochi mochi-happy" aria-hidden="true" width="40" height="44" viewBox="0 0 72 80" style="display: block; overflow: visible">
+      <ellipse cx="36" cy="72" rx="31" ry="7" fill="#EFE3DC"></ellipse>
+      <g class="m-squish">
+      <path class="m-tail" d="M50 69c11 1 15-7 11-15" fill="none" stroke="#2A211C" stroke-width="2.2" stroke-linecap="round"></path>
+      <path class="m-body" d="M20 70c0-14 6-26 16-26s16 12 16 26z" fill="#FFFAF4" stroke="#2A211C" stroke-width="2" stroke-linejoin="round"></path>
+      <ellipse cx="30.5" cy="70" rx="4.5" ry="2.6" fill="#FFFAF4" stroke="#2A211C" stroke-width="1.6"></ellipse>
+      <ellipse cx="41.5" cy="70" rx="4.5" ry="2.6" fill="#FFFAF4" stroke="#2A211C" stroke-width="1.6"></ellipse>
+      <g class="m-rise"><g class="m-head">
+      <path d="M22 29l1.5-15 11 8z" fill="#E8B58A" stroke="#2A211C" stroke-width="2" stroke-linejoin="round"></path>
+      <g class="m-ear"><path d="M50 29l-1.5-15-11 8z" fill="#FFFAF4" stroke="#2A211C" stroke-width="2" stroke-linejoin="round"></path><path d="M46.5 24l-.8-6-4.4 3.4z" fill="#F2B8B5"></path></g>
+      <ellipse cx="36" cy="34" rx="16" ry="13.5" fill="#FFFAF4" stroke="#2A211C" stroke-width="2"></ellipse>
+      <path d="M24 30c3-5 7-7 10-7-1 3-5 6-10 7z" fill="#E8B58A"></path>
+      <g style="display: none"><path d="M27.5 35q3 2.4 6 0M38.5 35q3 2.4 6 0" fill="none" stroke="#2A211C" stroke-width="1.8" stroke-linecap="round"></path></g>
+      <g style="display: none"><g class="m-eyes"><circle cx="30.5" cy="34" r="2.3" fill="#2A211C"></circle><circle cx="41.5" cy="34" r="2.3" fill="#2A211C"></circle><circle cx="31.3" cy="33.2" r="0.7" fill="#FFFFFF"></circle><circle cx="42.3" cy="33.2" r="0.7" fill="#FFFFFF"></circle></g></g>
+      <g style="display: inline"><path d="M27.5 36q3-4 6 0M38.5 36q3-4 6 0" fill="none" stroke="#2A211C" stroke-width="1.8" stroke-linecap="round"></path><ellipse cx="25.5" cy="39.5" rx="2.6" ry="1.5" fill="#F2A7A7" opacity="0.8"></ellipse><ellipse cx="46.5" cy="39.5" rx="2.6" ry="1.5" fill="#F2A7A7" opacity="0.8"></ellipse></g>
+      <path d="M34.6 38.4h2.8l-1.4 1.6z" fill="#E59A9A" stroke="#E59A9A" stroke-width="1" stroke-linejoin="round"></path>
+      <path d="M36 40.2q-1.6 1.8-3.4.8M36 40.2q1.6 1.8 3.4.8" fill="none" stroke="#2A211C" stroke-width="1.3" stroke-linecap="round"></path>
+      <path d="M26 45.5q10 5.5 20 0" fill="none" stroke="#9C5F55" stroke-width="3" stroke-linecap="round"></path>
+      <circle cx="36" cy="49" r="2.2" fill="#E9B949" stroke="#2A211C" stroke-width="1"></circle>
+      </g></g>
+      </g>
+      <g style="display: none"><text class="m-z" x="53" y="18" font-family="Inter, sans-serif" font-size="10" font-weight="600" fill="#2A211C">z</text><text class="m-z m-z2" x="58" y="12" font-family="Inter, sans-serif" font-size="8" font-weight="600" fill="#2A211C">z</text></g>
+      <g style="display: none"><path class="m-heart" d="M58 22c-2.6-2-5-3.5-5-5.6a2.5 2.5 0 0 1 5-.9 2.5 2.5 0 0 1 5 .9c0 2.1-2.4 3.6-5 5.6z" fill="#9C5F55"></path></g>
+    </svg><div><b>Mochi is purring</b><span class="bar"><i style="width:84%"></i></span><small>Instagram unlocks after your morning</small></div></div>
+      <p class="sec">Morning</p>
+      <p class="t ok">Big glass of water</p><p class="t ok">Skincare: cleanse + SPF</p><p class="t ok">10 min of movement</p>
+      <p class="sec">Afternoon</p>
+      <p class="t ok">Walk outside, no phone</p><p class="t ok">Read 10 pages</p>
+      <p class="sec">Evening</p>
+      <p class="t ok">3 things I'm grateful for</p><p class="t">Phone down by 10pm</p>
+    </div>
+    <div class="ph lock">
+      <p class="dt">Saturday 19 December</p><p class="tm">9:45</p>
+      <div class="nt"><b>Mochi <span>now</span></b>purrr… 2 left. Phone down by 10 and I'll keep your streak warm.</div>
+      <div class="nt"><b>Mochi <span>4h ago</span></b>Day 22 for you. I made tomorrow softer and moved Pilates to Thursday.</div>
+      <div class="nt"><b>Mochi <span>9h ago</span></b>I sat on your laptop. Go walk outside, I'll guard it.</div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.how{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:56px 0}
+.how h2{font-size:clamp(32px,5vw,44px);margin-bottom:28px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.card{background:var(--bg);border-radius:22px;padding:22px}
+.card h3{margin:0 0 6px;font-size:18px}
+.card p{margin:0;color:var(--muted)}
+.note{margin-top:16px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:10px 12px;font-size:14px;display:flex;gap:10px;align-items:flex-start}
+.note b{display:block;font-size:12px;color:var(--muted);font-weight:500}
+.dot{flex:none;width:30px;height:30px;border-radius:8px;background:var(--soft);display:grid;place-items:center;font-size:16px}
+@media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="how"><div class="wrap">
+  <h2>Less scrolling, softer days.</h2>
+  <div class="grid" id="cards"></div>
+</div></section>
+
+<style>
+.end{padding:56px 0 40px;text-align:center}
+.end h2{font-size:clamp(32px,5vw,44px);margin-bottom:18px}
+.cta{display:inline-flex;align-items:center;height:52px;border-radius:14px;padding:0 24px;background:var(--ink);color:#fff;font-weight:600;text-decoration:none}
+footer{padding:24px 0 40px;text-align:center;font-size:13px;color:var(--muted)}
+footer a{color:var(--muted)}
+</style>
+<section class="end"><div class="wrap">
+  <h2>Ready for your soft era?</h2>
+  <a class="cta" href="#f" id="cta">Join the waitlist</a>
+</div></section>
+<footer>Soft Era · made by a solo indie developer · <a href="https://www.instagram.com/thamlee2026/">Instagram</a></footer>
+
+<script>
+{
+// ---- Google Form settings: fill these in (see README) ----
+const FORM = {
+  action: 'https://docs.google.com/forms/d/e/1FAIpQLSfYvpBNUjJDGt9gwqC8f0HvqaGVOKbdP7zLqFK5pmzyeTgIFQ/formResponse',
+  email: 'entry.901777433',
+  goals: 'entry.1019364562',
+  source: 'entry.1608690054'
+};
+// ----------------------------------------------------------
+
+const goals = ['Morning routine','Less scrolling','Sleeping earlier','Skincare + self care','Drinking water','Moving more'];
+const cards = [
+  ['Scroll after, not before','Instagram stays locked until your morning list is done. Then it is all yours.','🔒','Mochi','I sat on your laptop. Go walk outside, I\u2019ll guard it.'],
+  ['A cat, not a coach','Mochi sleeps, wakes and purrs as you tick things off, and nudges you with a meow, not a guilt trip.','🐾','Mochi','mrrp\u2026 morning. Water first, then we stretch?'],
+  ['Made for real life','Night owl? Your day ends when you sleep. Miss a day? Your streak waits, no restart.','🌙','Mochi','purrr\u2026 2 left. Phone down by 10 and I\u2019ll keep your streak warm.']
+];
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+$('chips').innerHTML = goals.map(g => `<button type="button" class="chip" aria-pressed="false">${esc(g)}</button>`).join('');
+$('cards').innerHTML = cards.map(([h,p,i,who,n]) => `<div class="card"><h3>${esc(h)}</h3><p>${esc(p)}</p><div class="note"><span class="dot">${i}</span><span><b>${esc(who)} · now</b>${esc(n)}</span></div></div>`).join('');
+$('chips').addEventListener('click', e => {
+  const b = e.target.closest('.chip'); if (!b) return;
+  b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') === 'true' ? 'false' : 'true');
+});
+
+const cat = $('cat'), svg = cat.querySelector('svg');
+cat.addEventListener('click', () => { svg.classList.remove('mochi-pet'); void svg.getBoundingClientRect(); svg.classList.add('mochi-pet'); });
+
+$('cta').addEventListener('click', e => { e.preventDefault(); $('f').scrollIntoView({behavior:'smooth', block:'center'}); setTimeout(() => $('email').focus({preventScroll:true}), 450); });
+
+const params = new URLSearchParams(location.search);
+const source = params.get('src') || params.get('utm_source') || (/Instagram/i.test(navigator.userAgent) ? 'instagram' : 'direct');
+
+function showDone() { $('fields').hidden = true; $('done').hidden = false; svg.classList.add('mochi-pet'); }
+try { if (localStorage.getItem('softera_joined')) showDone(); } catch (e) {}
+
+$('f').addEventListener('submit', async e => {
+  e.preventDefault();
+  const email = $('email').value.trim(), msg = $('msg');
+  msg.className = 'msg'; msg.textContent = '';
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { msg.className = 'msg err'; msg.textContent = 'That email doesn\u2019t look right.'; $('email').focus(); return; }
+  if (!FORM.action || !FORM.email) { msg.className = 'msg err'; msg.textContent = 'The waitlist isn\u2019t connected yet. Please try again soon.'; console.warn('Soft Era: set FORM.action and FORM.email'); return; }
+  const picked = [...document.querySelectorAll('.chip[aria-pressed=true]')].map(b => b.textContent).join(', ');
+  const body = new FormData();
+  body.append(FORM.email, email);
+  if (FORM.goals) body.append(FORM.goals, picked);
+  if (FORM.source) body.append(FORM.source, source);
+  $('go').disabled = true; $('go').textContent = 'Joining\u2026';
+  try {
+    await fetch(FORM.action, { method: 'POST', mode: 'no-cors', body });
+    try { localStorage.setItem('softera_joined', '1'); } catch (e) {}
+    showDone();
+  } catch (err) {
+    msg.className = 'msg err'; msg.textContent = 'Couldn\u2019t reach the waitlist. Check your connection and try again.';
+  } finally { $('go').disabled = false; $('go').textContent = 'Join the waitlist'; }
+});
+
+$('share').addEventListener('click', async () => {
+  const url = location.origin + location.pathname, m = $('shareMsg');
+  try {
+    if (navigator.share) { await navigator.share({ title: 'Soft Era', text: 'a habit app with a cat who locks your insta till you\u2019re done 🐾', url }); return; }
+    await navigator.clipboard.writeText(url); m.textContent = 'Link copied.';
+  } catch (e) { m.textContent = url; }
+});
+}
+</script>
+</body>
+</html>
